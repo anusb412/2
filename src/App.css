@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: define GlowNest theme colors */
+:root {
+  --gn-black: #0a0a0a;
+  --gn-gray: #161616;
+  --gn-white: #f8f8f8;
+  --gn-amber: #ffb000;
+}
